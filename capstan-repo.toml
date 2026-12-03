@@ -1,0 +1,18 @@
+schema_version = 1
+name = "Capstan Official Packages"
+
+[[packages]]
+id = "official.endfield"
+kind = "theme"
+path = "packages/themes/endfield"
+name = "终末地 · Endfield"
+description = "切角、等高线与三色条的工业风格主题包。"
+release_asset = "endfield-*.capstan-theme"
+
+[[packages]]
+id = "official.shittim"
+kind = "theme"
+path = "packages/themes/shittim"
+name = "蔚蓝档案 · Shittim Chest"
+description = "11 所基沃托斯学院配色、3-slice 贴图与光环加载器。"
+release_asset = "shittim-*.capstan-theme"

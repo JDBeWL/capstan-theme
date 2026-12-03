@@ -1,0 +1,213 @@
+schema_version = 1
+id = "official.endfield"
+name = "终末地 · Endfield"
+version = "1.0.0"
+min_capstan_version = "0.9.0"
+author = "Capstan Official"
+description = "切角、等高线与三色条的工业风格主题包。"
+variants = []
+
+[appearance_labels]
+
+[geometry]
+artist_avatar_shape = "square"
+
+[geometry.radius]
+sm = 0.0
+controls = 0.0
+md = 0.0
+lg = 0.0
+pill = 0.0
+
+[geometry.corner_cut]
+enabled = true
+size = 8.0
+corners = [
+    "tl",
+    "br",
+]
+
+[geometry.card_shadow]
+enabled = false
+blur = 0.0
+offset_y = 0.0
+spread = 0.0
+
+[motion]
+hover_effect = "wipe_horizontal"
+spinner_style = "standard"
+
+[motion.durations_ms]
+hover = 280
+hover_row = 250
+panel_in = 280
+panel_out = 240
+page = 360
+seg = 280
+nav = 360
+toast_in = 280
+toast_out = 160
+
+[motion.easing]
+standard = [
+    0.2,
+    0.7,
+    0.1,
+    1.0,
+]
+mechanical = [
+    0.7,
+    0.0,
+    0.2,
+    1.0,
+]
+snap = [
+    0.16,
+    1.0,
+    0.3,
+    1.0,
+]
+
+[typography]
+ui_font = "Saira"
+field_font = "Saira Field"
+label_font = "Saira Label"
+fonts = []
+
+[typography.fallbacks]
+windows = [
+    "Microsoft YaHei UI",
+    "Microsoft YaHei",
+]
+macos = [
+    "PingFang SC",
+    "Hiragino Sans GB",
+]
+linux = [
+    "Noto Sans CJK SC",
+    "Noto Sans SC",
+    "WenQuanYi Micro Hei",
+]
+
+[palettes.light]
+paper = "#f4f4f2"
+panel = "#ffffff"
+ink = "#161616"
+ink2 = "#3f3f3f"
+faint = "#5c5c5c"
+rule = "#d9d9d6"
+rule_soft = "#e4e4e0"
+chip = "#e4e4e0"
+signal = "#fffa00"
+on_signal = "#161616"
+accent_hover = "#e6e100"
+mark = "#fffa008c"
+hover = "#f4f4f2"
+cursor = "#e4e4e0"
+tag_bg = "#e4e4e0"
+tag_fg = "#3f3f3f"
+scrim = "#16161680"
+danger = "#b3261e"
+on_danger = "#ffffff"
+control = "#161616"
+on_control = "#ffffff"
+control_hover = "#fffa00"
+on_control_hover = "#161616"
+trace = "#161616"
+accent_press = "#e6e100"
+active_row_bg = "#00000000"
+active_row_fg = "#161616"
+like_accent = "#161616"
+bond_bg = "#fffa00"
+bond_border = "#fffa00"
+bond_fg = "#161616"
+tactical = "#fffa00"
+on_tactical = "#161616"
+secondary_accent = "#fffa00"
+tactical_bright = "#e6e100"
+tactical_deep = "#e6e100"
+cyan = "#fffa00"
+cyan_bright = "#e6e100"
+cyan_soft = "#e4e4e0"
+button_top = "#161616"
+button_bevel = "#e6e100"
+border_strong = "#d9d9d6"
+topbar_bg = "#f4f4f2"
+dialogue_bg = "#161616"
+dialogue_fg = "#ffffff"
+soft_tint = "#e4e4e0"
+stripe = "#1616160d"
+shadow = "#00000000"
+
+[palettes.dark]
+paper = "#191919"
+panel = "#222222"
+ink = "#ededed"
+ink2 = "#c0c0c0"
+faint = "#a3a3a3"
+rule = "#353535"
+rule_soft = "#2a2a2a"
+chip = "#2e2e2e"
+signal = "#fffa00"
+on_signal = "#161616"
+accent_hover = "#fff84d"
+mark = "#fffa0038"
+hover = "#191919"
+cursor = "#303030"
+tag_bg = "#3a3a3a"
+tag_fg = "#ededed"
+scrim = "#000000a1"
+danger = "#ff8a7a"
+on_danger = "#161616"
+control = "#ededed"
+on_control = "#161616"
+control_hover = "#fffa00"
+on_control_hover = "#161616"
+trace = "#fffa00"
+accent_press = "#fff84d"
+active_row_bg = "#00000000"
+active_row_fg = "#ededed"
+like_accent = "#ededed"
+bond_bg = "#fffa00"
+bond_border = "#fffa00"
+bond_fg = "#161616"
+tactical = "#fffa00"
+on_tactical = "#161616"
+secondary_accent = "#fffa00"
+tactical_bright = "#fff84d"
+tactical_deep = "#fff84d"
+cyan = "#fffa00"
+cyan_bright = "#fff84d"
+cyan_soft = "#2e2e2e"
+button_top = "#ededed"
+button_bevel = "#fff84d"
+border_strong = "#353535"
+topbar_bg = "#191919"
+dialogue_bg = "#ededed"
+dialogue_fg = "#161616"
+soft_tint = "#2e2e2e"
+stripe = "#ededed0d"
+shadow = "#00000000"
+
+[slots."page.backdrop"]
+kind = "contour_terrain"
+color = "text"
+density = 1.0
+inset = 0.0
+
+[slots."section.eyebrow"]
+kind = "stripe_pattern"
+color = "accent"
+angle = 45.0
+width = 1.5
+gap = 9.2
+
+[slots."window.top_strip"]
+kind = "tri_color_strip"
+colors = [
+    "#ff00f0",
+    "#fffa00",
+    "#00ffa2",
+]
+height = 3.0
+sweep_on_start = true
